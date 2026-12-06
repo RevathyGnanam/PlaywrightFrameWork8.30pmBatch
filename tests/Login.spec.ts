@@ -29,6 +29,7 @@ test.beforeEach(async ({ page }) => {
   config = new TestConfig(); // Load config (URL, credentials)
   // Navigate to the application URL
   await page.goto(config.appurl); // Navigate to base URL
+console.log('vasuki Code')
 console.log('Revathy Code')
   // Initialize page objects
   homePage = new HomePage(page);
