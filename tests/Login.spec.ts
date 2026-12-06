@@ -35,12 +35,10 @@ test.beforeEach(async ({ page }) => {
   loginPage = new LoginPage(page);
   myAccountPage = new MyAccountPage(page);
 });
-
 // Optional cleanup after each test
 test.afterEach(async ({ page }) => {
   await page.close(); // Close browser tab (good practice in local/dev run)
 });
-
 test('Login with Valid Credentials @regression @smoke @master', async () => {
     //2) Navigate to Login page via Home page
     await homePage.clickMyAccountLink();

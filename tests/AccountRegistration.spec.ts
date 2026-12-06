@@ -33,7 +33,6 @@ test.afterEach(async ({ page }) => {
     await page.waitForTimeout(5000)
     await page.close();
 })
-
 test('Account Registration Test @regression @smoke @master', async () => {
 //Go to 'My Account' and click 'Register'
 await homePage.clickMyAccountLink();
