@@ -23,13 +23,13 @@ let config: TestConfig;
 let homePage: HomePage;
 let loginPage: LoginPage;
 let myAccountPage: MyAccountPage;
-console.log('Revathy Code')
+
 // This hook runs before each test
 test.beforeEach(async ({ page }) => {
   config = new TestConfig(); // Load config (URL, credentials)
   // Navigate to the application URL
   await page.goto(config.appurl); // Navigate to base URL
-
+console.log('vasuki Code')
   // Initialize page objects
   homePage = new HomePage(page);
   loginPage = new LoginPage(page);
