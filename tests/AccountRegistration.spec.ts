@@ -28,11 +28,11 @@ await page.goto(config.appurl);
  homePage = new HomePage(page);
  registrationPage = new RegistrationPage(page);
 })
-
 test.afterEach(async ({ page }) => {
     await page.waitForTimeout(5000)
     await page.close();
 })
+
 test('Account Registration Test @regression @smoke @master', async () => {
 //Go to 'My Account' and click 'Register'
 await homePage.clickMyAccountLink();
