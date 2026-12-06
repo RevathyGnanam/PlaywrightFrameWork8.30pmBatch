@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13032","Account Registration Test","chromium","2026-12-05","passed","2026-12-05","","AccountRegistration.spec.ts","",""
+"","8837","Login Test with JSON Data: Invalid login","chromium","2026-12-05","passed","2026-12-05","","LoginUsingDataDriven.spec.ts","",""
+"","13021","Login Test with JSON Data: Valid login","chromium","2026-12-05","passed","2026-12-05","","LoginUsingDataDriven.spec.ts","",""
+"","4849","Login with Valid Credentials","chromium","2026-12-05","passed","2026-12-05","","Login.spec.ts","",""
